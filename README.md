@@ -1085,3 +1085,8 @@ Please ensure you include the **Source** (link to the original creator) to give 
    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=ZeroLu/awesome-gemini-ai&type=Date" />
  </picture>
 </a>
+
+
+## Document & PDF Tools
+
+- [RedesignPDF](https://redesignpdf.com/remove-shadows-from-scanned-pdf) - Browser-based AI PDF visual editor for removing shadows from scanned PDFs and restyling document layouts.
