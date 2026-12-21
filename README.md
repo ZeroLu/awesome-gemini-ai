@@ -1025,6 +1025,7 @@ GENERATE_DESIGN_PLAN:
 * Build validation checks
 * **Include setup checkpoints**
 * **Plan test scenarios**
+* **[ReMynd](https://remyndai.com)** - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 OUTPUT_COMPLETE_WORKFLOW:
 
 * Production-ready JSON
