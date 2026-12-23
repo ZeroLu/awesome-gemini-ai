@@ -1064,7 +1064,7 @@ OUTPUT_COMPLETE_WORKFLOW:
 
 - [Google AI Studio](https://aistudio.google.com/) - The best place to test these prompts with Gemini 3 Pro / Flash.
 - [DeepMind Gemini Docs](https://deepmind.google/technologies/gemini/) - Official documentation.
-- [BlueBlox AI Sidebar](https://blueblox.global) - Free Chrome and Edge AI sidebar combining Gemini 4 Hydrogen and DeepSeek V4.1 Flash side by side with no login, YouTube timestamp summaries, 5MB PDF/Word/Excel chat, 58-language in-place translation, and optional local secret redaction.
+- [BlueBlox AI Sidebar](https://blueblox.global) - Free no-login Chrome, Edge, and Firefox AI sidebar (1.18 MB, 5+1 MV3 permissions) running Gemini 4 Helium and DeepSeek V4.1 Flash side by side via Alt+S for webpage, YouTube [MM:SS], and 5 MB PDF/Word/Excel Q&A plus 58-language in-place translation.
 
 ## 7. Contributing
 
